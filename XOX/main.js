@@ -169,24 +169,5 @@ function azurirajPotencijalni () {
 function startNewGame () {
   window.location.reload()
 
-  // Nesto fali, pa je bolje   window.location.reload()
-
-  // simbol = 'O'
-  // counter = 0
-  // player = 1
-  // skupPotBr = []
-  // p1 = false
-  // p2 = false
-
-  // for (let i = 0; i < 9; i++) {
-  //   box = allBoxes[i]
-  //   // box.classList.add('box')
-  //   box.style.background = 'brown'
-  //   // box.setAttribute('data-index', i)
-  //   box.innerText = ''
-  //   box.addEventListener('click', flip)
-  //   box.sab = 0
-  //   sum[i] = 0
-  // }
 
 }
